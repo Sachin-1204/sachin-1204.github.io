@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+slprj/
+*.slxc
+*.asv
+*.autosave
+q_table*.pkl
+training_log*.csv
+.env

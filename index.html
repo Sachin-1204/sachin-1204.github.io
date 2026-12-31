@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sachin Saravanan, robotics engineer</title>
+<meta name="description" content="Robotics engineer in Munich. Legged mechanisms, mobile robots and simulation.">
+<meta property="og:title" content="Sachin Saravanan, robotics engineer">
+<meta property="og:description" content="Legged mechanisms, mobile robots and simulation.">
+<meta property="og:image" content="https://sachin-1204.github.io/assets/quadruped.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M6 26 13 8l13 6' fill='none' stroke='%231746a2' stroke-width='3'/><circle cx='13' cy='8' r='4' fill='%231746a2'/></svg>">
+<style>
+:root{--paper:#f6f8fb;--sheet:#fff;--ink:#14213a;--soft:#51607a;--line:#c5d0e2;--blue:#1746a2}
+@media (prefers-color-scheme:dark){:root{--paper:#0e1626;--sheet:#152036;--ink:#e8eefa;--soft:#a5b3cc;--line:#2d3d5c;--blue:#8db4ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+header strong{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0;font-weight:600}
+h1{font-size:clamp(2.3rem,5.6vw,4rem);letter-spacing:-.025em}
+h2{font-size:1.75rem;letter-spacing:-.01em;margin-bottom:26px}
+h3{font-size:1.25rem}
+section{padding:60px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center;padding-top:48px;padding-bottom:76px}
+.hero p{font-size:1.15rem;color:var(--soft);max-width:34em}
+figure{margin:0}
+.sheet{background:var(--sheet);border:1px solid var(--line)}
+.hero img{width:100%}
+figcaption{padding:12px 16px;font-size:.92rem;color:var(--soft);border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}
+.feature{display:grid;grid-template-columns:1fr 1fr}
+.feature>div{padding:34px}
+.feature>img{width:100%;height:100%;object-fit:contain;background:#fff;padding:20px;border-left:1px solid var(--line)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:22px 0}
+dt{font-weight:600;font-variant-numeric:tabular-nums}
+dd{margin:0;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:24px}
+.card{display:flex;flex-direction:column}
+.card img{width:100%;height:230px;object-fit:contain;background:#fff;border-bottom:1px solid var(--line);padding:12px}
+.card div{padding:22px 24px 26px}
+.card p{margin:8px 0 12px;color:var(--soft)}
+.tools{font-size:.92rem;color:var(--soft)}
+.more{list-style:none;padding:0;margin:36px 0 0}
+.more li,.rows li{padding:14px 0;border-top:1px solid var(--line)}
+.rows{list-style:none;margin:0;padding:0}
+.rows span,.more span{display:block;color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+footer{border-top:1px solid var(--line);padding:34px 0 60px}
+@media (max-width:760px){.hero,.feature,.grid,.two{grid-template-columns:1fr}.hero{gap:32px;padding-top:24px}.feature>img{border-left:0;border-top:1px solid var(--line)}.feature>div{padding:24px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <strong>Sachin Saravanan</strong>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#background">Background</a><a href="https://github.com/Sachin-1204">GitHub</a></nav>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>I build robots that walk, map and move.</h1>
+      <p>I'm a robotics engineer in Munich. I design mechanisms, test them in simulation, then build the hardware and find out what I got wrong.</p>
+      <div class="links"><a href="#projects">See the projects</a><a href="https://www.linkedin.com/in/sachin-saravanan-3149892a1">LinkedIn</a><a href="https://scholar.google.com/citations?user=ZCSGjk8AAAAJ&amp;hl=en">Google Scholar</a></div>
+    </div>
+    <figure class="sheet"><img src="assets/quadruped.jpg" alt="Quadruped robot prototype made of black steel links, standing on four legs"><figcaption>Quadruped prototype, 2026. One motor per leg.</figcaption></figure>
+  </div>
+
+  <section id="projects"><div class="wrap">
+    <h2>Projects</h2>
+    <article class="sheet feature">
+      <div>
+        <h3>Bio-inspired quadruped</h3>
+        <p>Most walking robots need several motors per leg. This one uses a four-bar linkage and a pantograph to trace the paw path of a dog with a single motor.</p>
+        <dl><dt>22.2 cm</dt><dd>step length</dd><dt>11.6 cm</dt><dd>step height</dd><dt>0.36 m/s</dt><dd>walking speed in simulation</dd></dl>
+        <p>The first prototype was too heavy to walk. A truss chassis and lighter links got it moving on the floor.</p>
+        <a href="https://github.com/Sachin-1204/bio-inspired-quadruped">Model, CAD and firmware</a>
+      </div>
+      <img src="assets/trajectory.jpg" alt="Plot of the closed foot path, marked with step length 11.10 and step height 5.80 centimetres before scaling">
+    </article>
+    <div class="grid">
+      <article class="sheet card"><img src="assets/navrobot.png" alt="CAD model of a round two-deck robot with a LiDAR on top"><div><h3><a href="https://github.com/Sachin-1204/ros2-autonomous-navigation-robot">ROS 2 navigation robot</a></h3><p>Maps a room with LiDAR, then drives itself to a goal. Built on a chassis we designed and cut.</p><span class="tools">ROS 2 Humble, Cartographer, Nav2</span></div></article>
+      <article class="sheet card"><img src="assets/slam.png" alt="EKF-SLAM simulation showing the true and estimated circular path among five landmarks"><div><h3><a href="https://github.com/Sachin-1204/mobile-robotics-simulations">Mobile robotics simulations</a></h3><p>EKF-SLAM, Dynamic Window Approach, particle filter, RANSAC and swarm foraging, written from scratch.</p><span class="tools">MATLAB, Python</span></div></article>
+      <article class="sheet card"><img src="assets/qlearning.png" alt="Reward per training episode, dropping each time the maze changes and then recovering"><div><h3><a href="https://github.com/Sachin-1204/rl-path-planning">Path planning with Q-learning</a></h3><p>An agent that relearns a maze each time it changes.</p><span class="tools">Python</span></div></article>
+      <article class="sheet card"><img src="assets/uav.png" alt="Map of ten drone positions and their coverage circles over fifty moving targets"><div><h3><a href="https://github.com/Sachin-1204/uav-coverage-optimization">UAV coverage optimization</a></h3><p>Finds the fewest drones that never lose a moving target. In one run each, particle swarm needed 10 and a genetic algorithm 16.</p><span class="tools">MATLAB</span></div></article>
+    </div>
+    <ul class="more">
+      <li><a href="https://github.com/Sachin-1204/predictive-maintenance-ml">Predictive maintenance</a><span>Predicts machine failures with 92% precision and 69% recall on held-out data.</span></li>
+      <li><a href="https://github.com/Sachin-1204/railway-fire-detection">Railway fire detection</a><span>An early Arduino sketch from the project behind our IEEE paper.</span></li>
+      <li><a href="https://github.com/Sachin-1204/robotics-coursework">Coursework</a><span>Kinematics, control, numerical methods and LabVIEW.</span></li>
+    </ul>
+  </div></section>
+
+  <section id="publications"><div class="wrap">
+    <h2>Publications</h2>
+    <ul class="rows">
+      <li><strong>Physics-Informed Reinforcement Learning with Euler-Lagrange Constraints for Robotic Manipulation Optimization</strong><span>7th International Conference on Electrical, Control and Instrumentation Engineering (ICECIE), IEEE, 2025</span></li>
+      <li><strong>Automated Fire Detection and Suppression System for Railway Safety Using LabVIEW and GSM</strong><span>Recent Advances in Computing and Systems (REACS), IEEE, 2025</span></li>
+    </ul>
+  </div></section>
+
+  <section id="background"><div class="wrap two">
+    <div>
+      <h2>Background</h2>
+      <ul class="rows">
+        <li><strong>Automotive Systems Engineering and Management</strong><span>FOM University of Applied Sciences, Munich. Since October 2026</span></li>
+        <li><strong>B.Tech</strong><span>Amrita Vishwa Vidyapeetham, Coimbatore. 2022 to 2026</span></li>
+        <li><strong>Summer research intern, Mechatronics and Robotics</strong><span>IIEST Shibpur. May to June 2025</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <ul class="rows">
+        <li><strong>Robotics</strong><span>ROS, ROS 2, SLAM, Nav2, kinematics and dynamics, control</span></li>
+        <li><strong>Design</strong><span>Fusion 360, FEA, topology optimization, additive manufacturing</span></li>
+        <li><strong>Software and hardware</strong><span>Python, MATLAB/Simulink, LabVIEW, Linux, ESP32, Arduino, PLC</span></li>
+        <li><strong>Languages</strong><span>English, Hindi, Tamil, Telugu</span></li>
+      </ul>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap links"><a href="https://www.linkedin.com/in/sachin-saravanan-3149892a1">Contact me on LinkedIn</a><a href="https://github.com/Sachin-1204">GitHub</a><a href="https://scholar.google.com/citations?user=ZCSGjk8AAAAJ&amp;hl=en">Google Scholar</a></div></footer>
+</body>
+</html>
